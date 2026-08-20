@@ -1,0 +1,5 @@
+{
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.title": "Максимальная защита",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.description": "В этом ходу можно получить не более [blue]15[/blue] [gold]защиты[/gold] (излишек снимается в конце вашего хода).",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.smartDescription": "В этом ходу можно получить не более [blue]{Amount}[/blue] [gold]защиты[/gold] (излишек снимается в конце вашего хода)."
+}

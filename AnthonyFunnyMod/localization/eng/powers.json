@@ -1,0 +1,5 @@
+{
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.title": "Max Block",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.description": "Gain at most [blue]15[/blue] [gold]Block[/gold] this turn (excess [gold]Block[/gold] is removed at the end of your turn).",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.smartDescription": "Gain at most [blue]{Amount}[/blue] [gold]Block[/gold] this turn (excess [gold]Block[/gold] is removed at the end of your turn)."
+}

@@ -1,0 +1,4 @@
+{
+  "MERCHANT.cardRemovalFail.dontDo": "แก[red][jitter]กำจัดการ์ดไม่ได้[/jitter][/red]",
+  "MERCHANT.cardRemovalFail.notGood": "[red][jitter]การกำจัดการ์ด[/jitter][/red]ไม่ดี"
+}

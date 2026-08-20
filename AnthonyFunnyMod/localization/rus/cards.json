@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Идеальный удар Энтони",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Наносит {CalculatedDamage:diff()} урона.\nЗа каждую карту в вашей [gold]колоде[/gold] наносит {ExtraDamage:diff()} дополнительного урона.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Идеальная защита Энтони",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Даёт {CalculatedBlock:diff()} [gold]защиты[/gold].\nЗа каждую карту в вашей [gold]колоде[/gold] даёт [green]{CalculationExtra:diff()}[/green] дополнительной [gold]защиты[/gold].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Защита Энтони",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Даёт {Block:diff()} [gold]защиты[/gold]. В следующий ход даёт {BlockNextTurn:diff()} [gold]защиты[/gold].\nВ этом ходу можно получить не более {MaxBlock:diff()} [gold]защиты[/gold] (излишек [gold]защиты[/gold] снимается в конце вашего хода).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Удар Энтони",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Наносит {CalculatedDamage:diff()} урона. Добавляет [gold]Удар Энтони[/gold] в вашу [gold]колоду[/gold] и [gold]стопку добора[/gold]. За каждый [gold]Удар Энтони[/gold] у вас наносит {ExtraDamage:diff()} дополнительного урона.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Фирменный гримуар Энтони A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "В конце боя удалите X карт из вашей [gold]колоды[/gold]. Если общее число карт, удалённых этой картой, превысит {Cards:diff()} {Cards:plural(ru):карту|карты|карт}, [red]вы проигрываете забег[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Фирменный гримуар Энтони B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Если в вашей [gold]колоде[/gold] меньше {Cards:diff()} {Cards:plural(ru):карту|карты|карт}, [red]вы проигрываете забег[/red]. В противном случае в конце боя удалите X карт из вашей [gold]колоды[/gold]."
+}

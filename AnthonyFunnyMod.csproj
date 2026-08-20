@@ -1,0 +1,59 @@
+﻿<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+	  <LangVersion>latest</LangVersion>
+	  <Nullable>enable</Nullable>
+	  <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+	  <Sts2Dir>D:\SteamLibrary\steamapps\common\Slay the Spire 2</Sts2Dir>
+	  <Sts2DataDir>$(Sts2Dir)\data_sts2_windows_x86_64</Sts2DataDir>
+	  <RitsuLibDeployDir>$(Sts2Dir)/mods/RitsuLib/</RitsuLibDeployDir>
+	  <VersionPrefix>1.0.0</VersionPrefix>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="AnthonyFunnyMod.json" />
+    <Content Include="AnthonyFunnyMod\images\*" />
+	  <Content Remove="AnthonyFunnyMod\images\*.import" />
+	  <Content Include="AnthonyFunnyMod\images\cards\*" />
+	  <Content Remove="AnthonyFunnyMod\images\cards\*.import" />
+	  <Content Include="AnthonyFunnyMod\images\relics\*" />
+	  <Content Remove="AnthonyFunnyMod\images\relics\*.import" />
+	  <Content Include="AnthonyFunnyMod\images\scenes\*" />
+	  <Content Remove="AnthonyFunnyMod\images\scenes\*.import" />
+	  <Content Include="AnthonyFunnyMod\localization\zhs\*" />
+	  <Content Remove="AnthonyFunnyMod\localization\zhs\*.import" />
+	  <Content Include="AnthonyFunnyMod\scenes\*" />
+	  <Compile Remove=".godot\**" />
+	  <Content Remove="AnthonyFunnyMod\scenes\*.import" />
+	  <EmbeddedResource Remove=".godot\**" />	  
+	  
+  </ItemGroup>
+	<ItemGroup>
+		<Reference Include="sts2">
+			<HintPath>$(Sts2DataDir)\sts2.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="0Harmony">
+			<HintPath>$(Sts2DataDir)\0Harmony.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+	</ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="STS2.RitsuLib" Version="0.5.12" />
+  </ItemGroup>
+	<Target Name="Copy Debug Mod" AfterTargets="PostBuildEvent" Condition="'$(Configuration)' == 'Debug' Or '$(Configuration)' == 'ExportDebug'">
+		<Message Text="Copying mod to Slay the Spire 2 mods folder..." Importance="high" />
+		<MakeDir Directories="$(Sts2Dir)/mods/" />
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(Sts2Dir)/mods/$(MSBuildProjectName)/" />
+		<Copy SourceFiles="$(MSBuildProjectName).json" DestinationFolder="$(Sts2Dir)/mods/$(MSBuildProjectName)/" />
+	</Target>
+	<Target Name="Copy Release Mod" AfterTargets="PostBuildEvent" Condition="'$(Configuration)' == 'ExportRelease'">
+		<Message Text="Copying mod to ModUploader folder..." Importance="high" />
+		<MakeDir Directories="$(MSBuildProjectDirectory)/ModUploader/WorkSpace/content" />
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)/ModUploader/WorkSpace/content/" />
+		<Copy SourceFiles="$(MSBuildProjectName).json" DestinationFolder="$(MSBuildProjectDirectory)/ModUploader/WorkSpace/content/" />
+		
+	</Target>
+  <ProjectExtensions><VisualStudio><UserProperties /></VisualStudio></ProjectExtensions>
+</Project>

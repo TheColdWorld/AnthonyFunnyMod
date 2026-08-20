@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Frapper d'Anthony parfaite",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Inflige {CalculatedDamage:diff()} dégâts.\nPour chaque carte de votre [gold]Deck[/gold], inflige {ExtraDamage:diff()} dégâts supplémentaires.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Défense d'Anthony parfaite",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Gagnez {CalculatedBlock:diff()} d'[gold]Armure[/gold].\nPour chaque carte de votre [gold]Deck[/gold], gagnez [green]{CalculationExtra:diff()}[/green] d'[gold]Armure[/gold] supplémentaire.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Défense d'Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Gagnez {Block:diff()} d'[gold]Armure[/gold]. Au prochain tour, gagnez {BlockNextTurn:diff()} d'[gold]Armure[/gold].\nVous pouvez gagner au maximum {MaxBlock:diff()} d'[gold]Armure[/gold] ce tour-ci (l'excédent est retiré à la fin de votre tour).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Frapper d'Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Inflige {CalculatedDamage:diff()} dégâts. Ajoutez une [gold]Frapper d'Anthony[/gold] à votre [gold]Deck[/gold] et à votre [gold]Pioche[/gold]. Pour chaque [gold]Frapper d'Anthony[/gold] que vous possédez, infligez {ExtraDamage:diff()} dégâts supplémentaires.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Grimoire saveur d'Anthony A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "À la fin du combat, retirez X cartes de votre [gold]Deck[/gold]. Si le nombre total de cartes retirées par cette carte dépasse {Cards:diff()} {Cards:plural:carte|cartes}, [red]vous perdez la partie[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Grimoire saveur d'Anthony B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Si votre [gold]Deck[/gold] contient moins de {Cards:diff()} {Cards:plural:carte|cartes}, [red]vous perdez la partie[/red]. Sinon, à la fin du combat, retirez X cartes de votre [gold]Deck[/gold]."
+}

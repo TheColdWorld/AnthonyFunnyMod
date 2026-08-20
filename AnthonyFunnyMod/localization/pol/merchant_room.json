@@ -1,0 +1,4 @@
+{
+  "MERCHANT.cardRemovalFail.dontDo": "Nie możesz [red][jitter]usuwać kart[/jitter][/red]",
+  "MERCHANT.cardRemovalFail.notGood": "[red][jitter]Usuwanie kart[/jitter][/red] jest złe"
+}

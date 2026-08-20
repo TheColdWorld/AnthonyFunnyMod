@@ -1,0 +1,4 @@
+{
+  "MERCHANT.cardRemovalFail.dontDo": "Kamu tidak bisa [red][jitter]membuang kartu[/jitter][/red]",
+  "MERCHANT.cardRemovalFail.notGood": "[red][jitter]Membuang kartu[/jitter][/red] itu tidak baik"
+}

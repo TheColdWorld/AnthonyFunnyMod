@@ -1,0 +1,4 @@
+{
+  "MERCHANT.cardRemovalFail.dontDo": "[red][jitter]Kart kaldıramazsın[/jitter][/red]",
+  "MERCHANT.cardRemovalFail.notGood": "[red][jitter]Kart kaldırmak[/jitter][/red] iyi değil"
+}

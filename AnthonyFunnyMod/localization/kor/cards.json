@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "완벽한 앤서니 타격",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "{CalculatedDamage:diff()} 피해를 줍니다.\n[gold]덱[/gold]의 카드마다 {ExtraDamage:diff()} 추가 피해를 줍니다.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "완벽한 앤서니 방어",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "{CalculatedBlock:diff()}의 [gold]방어도[/gold]를 얻습니다.\n[gold]덱[/gold]의 카드마다 [green]{CalculationExtra:diff()}[/green]의 추가 [gold]방어도[/gold]를 얻습니다.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "앤서니 방어",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "{Block:diff()}의 [gold]방어도[/gold]를 얻습니다. 다음 턴에 {BlockNextTurn:diff()}의 [gold]방어도[/gold]를 얻습니다.\n이번 턴에는 최대 {MaxBlock:diff()}의 [gold]방어도[/gold]만 얻을 수 있습니다(초과분은 턴 종료 시 제거됩니다).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "앤서니 타격",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "{CalculatedDamage:diff()} 피해를 줍니다. [gold]앤서니 타격[/gold]을 [gold]덱[/gold]과 [gold]드로우 더미[/gold]에 추가합니다. 가진 [gold]앤서니 타격[/gold]마다 {ExtraDamage:diff()} 추가 피해를 줍니다.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "앤서니풍 마법서 A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "전투 종료 시 [gold]덱[/gold]에서 X장의 카드를 제거합니다. 이 카드로 제거한 카드 수가 {Cards:diff()}장을 초과하면 [red]런에서 패배합니다[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "앤서니풍 마법서 B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "[gold]덱[/gold]이 {Cards:diff()}장 미만이면 [red]런에서 패배합니다[/red]. 그렇지 않으면 전투 종료 시 [gold]덱[/gold]에서 X장의 카드를 제거합니다."
+}

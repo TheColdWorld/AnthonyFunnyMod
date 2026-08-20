@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Serangan Anthony Sempurna",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Berikan {CalculatedDamage:diff()} damage.\nUntuk setiap kartu di [gold]Dek[/gold]-mu, berikan {ExtraDamage:diff()} damage tambahan.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Pertahanan Anthony Sempurna",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Dapatkan {CalculatedBlock:diff()} [gold]Blok[/gold].\nUntuk setiap kartu di [gold]Dek[/gold]-mu, dapatkan [green]{CalculationExtra:diff()}[/green] [gold]Blok[/gold] tambahan.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Pertahanan Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Dapatkan {Block:diff()} [gold]Blok[/gold]. Pada giliran berikutnya, dapatkan {BlockNextTurn:diff()} [gold]Blok[/gold].\nKamu hanya bisa mendapatkan maksimal {MaxBlock:diff()} [gold]Blok[/gold] pada giliran ini (kelebihan [gold]Blok[/gold] dibuang di akhir giliranmu).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Serangan Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Berikan {CalculatedDamage:diff()} damage. Tambahkan satu [gold]Serangan Anthony[/gold] ke [gold]Dek[/gold]-mu dan [gold]Tumpukan Ambil[/gold]. Untuk setiap [gold]Serangan Anthony[/gold] yang kamu miliki, berikan {ExtraDamage:diff()} damage tambahan.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Grimoire Rasa Anthony A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Di akhir pertarungan, buang X kartu dari [gold]Dek[/gold]-mu. Jika jumlah total kartu yang dibuang oleh kartu ini melebihi {Cards:diff()} {Cards:plural:kartu|kartu}, [red]kamu kalah dalam perjalanan ini[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Grimoire Rasa Anthony B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Jika [gold]Dek[/gold]-mu memiliki kurang dari {Cards:diff()} {Cards:plural:kartu|kartu}, [red]kamu kalah dalam perjalanan ini[/red]. Jika tidak, di akhir pertarungan buang X kartu dari [gold]Dek[/gold]-mu."
+}

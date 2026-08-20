@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.vs
+AnthonyFunnyMod.pck
+future.txt
+*.import
+*.uid
+ModUploader

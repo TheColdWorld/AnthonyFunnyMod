@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "完美東尼打擊",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "造成{CalculatedDamage:diff()}點傷害。\n你的[gold]牌組[/gold]中每有一張牌，傷害+{ExtraDamage:diff()}",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "完美東尼防禦",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "獲得{CalculatedBlock:diff()}點[gold]格擋[/gold]。\n你的[gold]牌組[/gold]中每有一張牌，獲得的[gold]格擋[/gold]+[green]{CalculationExtra:diff()}[/green]",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "東尼防禦",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "獲得{Block:diff()}點[gold]格擋[/gold]，下回合獲得{BlockNextTurn:diff()}點[gold]格擋[/gold]。\n本回合最多獲得{MaxBlock:diff()}點[gold]格擋[/gold]（超出的[gold]格擋[/gold]會在你的回合結束時移除）",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "東尼打擊",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "造成{CalculatedDamage:diff()}點[gold]傷害[/gold]，並將一張[gold]東尼打擊[/gold]加入你的[gold]牌組[/gold]和[gold]抽牌堆[/gold]。你每有一張[gold]東尼打擊[/gold]，傷害+{ExtraDamage:diff()}",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "東尼風味魔典A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "戰鬥結束後，從你的[gold]牌組[/gold]中移除X張牌。若透過此牌累計移除的牌數超過{Cards:diff()}張，[red]輸掉本局[/red]",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "東尼風味魔典B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "若你的[gold]牌組[/gold]少於{Cards:diff()}張，[red]輸掉本局[/red]；否則，在戰鬥結束後從你的[gold]牌組[/gold]中移除X張牌"
+}

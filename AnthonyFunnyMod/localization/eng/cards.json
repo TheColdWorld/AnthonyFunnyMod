@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Perfect Anthony Strike",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Deal {CalculatedDamage:diff()} damage.\nFor each card in your [gold]Deck[/gold], deal {ExtraDamage:diff()} additional damage.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Perfect Anthony Defend",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold].\nFor each card in your [gold]Deck[/gold], gain [green]{CalculationExtra:diff()}[/green] additional [gold]Block[/gold].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Anthony Defend",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Gain {Block:diff()} [gold]Block[/gold]. Next turn, gain {BlockNextTurn:diff()} [gold]Block[/gold].\nYou can gain at most {MaxBlock:diff()} [gold]Block[/gold] this turn (excess [gold]Block[/gold] is removed at the end of your turn).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Anthony Strike",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Deal {CalculatedDamage:diff()} damage. Add a [gold]Anthony Strike[/gold] to your [gold]Deck[/gold] and [gold]Draw Pile[/gold]. For each [gold]Anthony Strike[/gold] you have, deal {ExtraDamage:diff()} additional damage.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Anthony's Flavor Grimoire A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "At the end of combat, remove X cards from your [gold]Deck[/gold]. If the total number of cards removed by this card exceeds {Cards:diff()} {Cards:plural:card|cards}, [red]lose the run[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Anthony's Flavor Grimoire B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "If your [gold]Deck[/gold] has fewer than {Cards:diff()} {Cards:plural:card|cards}, [red]lose the run[/red]. Otherwise, at the end of combat, remove X cards from your [gold]Deck[/gold]."
+}

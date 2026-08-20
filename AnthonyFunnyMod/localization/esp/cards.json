@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Golpe de Anthony perfecto",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Inflige {CalculatedDamage:diff()} de daño.\nPor cada carta en tu [gold]mazo[/gold], inflige {ExtraDamage:diff()} de daño adicional.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Defensa de Anthony perfecta",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Gana {CalculatedBlock:diff()} de [gold]Bloqueo[/gold].\nPor cada carta en tu [gold]mazo[/gold], gana [green]{CalculationExtra:diff()}[/green] de [gold]Bloqueo[/gold] adicional.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Defensa de Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Gana {Block:diff()} de [gold]Bloqueo[/gold]. El próximo turno, gana {BlockNextTurn:diff()} de [gold]Bloqueo[/gold].\nPuedes ganar como máximo {MaxBlock:diff()} de [gold]Bloqueo[/gold] este turno (el exceso se elimina al final de tu turno).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Golpe de Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Inflige {CalculatedDamage:diff()} de daño. Añade un [gold]Golpe de Anthony[/gold] a tu [gold]mazo[/gold] y a tu [gold]pila de robo[/gold]. Por cada [gold]Golpe de Anthony[/gold] que tengas, inflige {ExtraDamage:diff()} de daño adicional.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Grimorio de sabor de Anthony A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Al final del combate, elimina X cartas de tu [gold]mazo[/gold]. Si el número total de cartas eliminadas por esta carta supera {Cards:diff()} {Cards:plural:carta|cartas}, [red]pierdes la partida[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Grimorio de sabor de Anthony B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Si tu [gold]mazo[/gold] tiene menos de {Cards:diff()} {Cards:plural:carta|cartas}, [red]pierdes la partida[/red]. De lo contrario, al final del combate, elimina X cartas de tu [gold]mazo[/gold]."
+}

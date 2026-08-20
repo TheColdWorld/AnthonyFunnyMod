@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Idealne uderzenie Anthony'ego",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Zadaje {CalculatedDamage:diff()} obrażeń.\nZa każdą kartę w twojej [gold]talii[/gold] zadaje {ExtraDamage:diff()} dodatkowych obrażeń.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Idealna obrona Anthony'ego",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Uzyskaj {CalculatedBlock:diff()} pkt. [gold]Bloku[/gold].\nZa każdą kartę w twojej [gold]talii[/gold] uzyskaj [green]{CalculationExtra:diff()}[/green] dodatkowego [gold]Bloku[/gold].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Obrona Anthony'ego",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Uzyskaj {Block:diff()} pkt. [gold]Bloku[/gold]. W następnej turze uzyskaj {BlockNextTurn:diff()} pkt. [gold]Bloku[/gold].\nW tej turze możesz uzyskać maksymalnie {MaxBlock:diff()} pkt. [gold]Bloku[/gold] (nadmiar [gold]Bloku[/gold] jest usuwany na końcu twojej tury).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Uderzenie Anthony'ego",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Zadaje {CalculatedDamage:diff()} obrażeń. Dodaje [gold]Uderzenie Anthony'ego[/gold] do twojej [gold]talii[/gold] i [gold]stosu dobierania[/gold]. Za każde [gold]Uderzenie Anthony'ego[/gold] u ciebie zadaje {ExtraDamage:diff()} dodatkowych obrażeń.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Księga smaku Anthony'ego A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Na końcu walki usuń X kart ze swojej [gold]talii[/gold]. Jeśli łączna liczba kart usuniętych przez tę kartę przekroczy {Cards:diff()} {Cards:plural:kartę|karty|kart}, [red]przegrywasz bieg[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Księga smaku Anthony'ego B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Jeśli twoja [gold]talia[/gold] ma mniej niż {Cards:diff()} {Cards:plural:kartę|karty|kart}, [red]przegrywasz bieg[/red]. W przeciwnym razie na końcu walki usuń X kart ze swojej [gold]talii[/gold]."
+}

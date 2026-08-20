@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Mükemmel Anthony Darbesi",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "{CalculatedDamage:diff()} hasar verir.\n[gold]Destenizdeki[/gold] her kart için {ExtraDamage:diff()} ek hasar verir.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Mükemmel Anthony Savunması",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "{CalculatedBlock:diff()} [gold]Blok[/gold] kazanır.\n[gold]Destenizdeki[/gold] her kart için [green]{CalculationExtra:diff()}[/green] ek [gold]Blok[/gold] kazanır.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Anthony Savunması",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "{Block:diff()} [gold]Blok[/gold] kazan. Sonraki turda {BlockNextTurn:diff()} [gold]Blok[/gold] kazan.\nBu turda en fazla {MaxBlock:diff()} [gold]Blok[/gold] kazanabilirsin (fazla [gold]Blok[/gold] turun sonunda kaldırılır).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Anthony Darbesi",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "{CalculatedDamage:diff()} hasar verir. [gold]Destene[/gold] ve [gold]Çekiş Destesi[/gold]'ne bir [gold]Anthony Darbesi[/gold] ekler. Sahip olduğun her [gold]Anthony Darbesi[/gold] için {ExtraDamage:diff()} ek hasar verir.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Anthony Lezzetli Grimoire A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Savaşın sonunda [gold]destenden[/gold] X kartı çıkar. Bu kart tarafından çıkarılan toplam kart sayısı {Cards:diff()} {Cards:plural:kart|kart} sınırını aşarsa [red]koşuyu kaybedersin[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Anthony Lezzetli Grimoire B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "[gold]Desten[/gold] {Cards:diff()} {Cards:plural:kart|kart} azsa [red]koşuyu kaybedersin[/red]. Aksi halde savaşın sonunda [gold]destenden[/gold] X kartı çıkar."
+}

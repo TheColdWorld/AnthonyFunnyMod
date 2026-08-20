@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "完璧なアンソニーストライク",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "{CalculatedDamage:diff()}ダメージを与える。\n[gold]デッキ[/gold]のカード1枚につき、{ExtraDamage:diff()}追加ダメージを与える。",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "完璧なアンソニーディフェンス",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "{CalculatedBlock:diff()}の[gold]ブロック[/gold]を得る。\n[gold]デッキ[/gold]のカード1枚につき、[green]{CalculationExtra:diff()}[/green]の追加[gold]ブロック[/gold]を得る。",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "アンソニーディフェンス",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "{Block:diff()}の[gold]ブロック[/gold]を得る。次のターン、{BlockNextTurn:diff()}の[gold]ブロック[/gold]を得る。\nこのターンは最大{MaxBlock:diff()}の[gold]ブロック[/gold]しか得られない（超過分はターン終了時に取り除かれる）。",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "アンソニーストライク",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "{CalculatedDamage:diff()}ダメージを与える。[gold]アンソニーストライク[/gold]を[gold]デッキ[/gold]と[gold]ドロー山札[/gold]に加える。所持している[gold]アンソニーストライク[/gold]1枚につき、{ExtraDamage:diff()}追加ダメージを与える。",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "アンソニー風味グリモワールA",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "戦闘終了時、[gold]デッキ[/gold]からX枚のカードを削除する。このカードで削除したカードの合計が{Cards:diff()}枚を超えると、[red]ランに敗北する[/red]。",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "アンソニー風味グリモワールB",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "[gold]デッキ[/gold]が{Cards:diff()}枚未満なら、[red]ランに敗北する[/red]。そうでなければ、戦闘終了時に[gold]デッキ[/gold]からX枚のカードを削除する。"
+}

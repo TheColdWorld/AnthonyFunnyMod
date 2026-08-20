@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Colpo di Anthony perfetto",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Infliggi {CalculatedDamage:diff()} danni.\nPer ogni carta nel tuo [gold]mazzo[/gold], infliggi {ExtraDamage:diff()} danni aggiuntivi.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Difesa di Anthony perfetta",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Ottieni {CalculatedBlock:diff()} [gold]Blocco[/gold].\nPer ogni carta nel tuo [gold]mazzo[/gold], ottieni [green]{CalculationExtra:diff()}[/green] [gold]Blocco[/gold] aggiuntivo.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Difesa di Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Ottieni {Block:diff()} [gold]Blocco[/gold]. Al prossimo turno, ottieni {BlockNextTurn:diff()} [gold]Blocco[/gold].\nPuoi ottenere al massimo {MaxBlock:diff()} [gold]Blocco[/gold] in questo turno (il [gold]Blocco[/gold] in eccesso viene rimosso alla fine del tuo turno).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Colpo di Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Infliggi {CalculatedDamage:diff()} danni. Aggiungi un [gold]Colpo di Anthony[/gold] al tuo [gold]mazzo[/gold] e alla tua [gold]pila di pesca[/gold]. Per ogni [gold]Colpo di Anthony[/gold] che possiedi, infliggi {ExtraDamage:diff()} danni aggiuntivi.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Grimorio del gusto di Anthony A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Alla fine del combattimento, rimuovi X carte dal tuo [gold]mazzo[/gold]. Se il numero totale di carte rimosse da questa carta supera {Cards:diff()} {Cards:plural:carta|carte}, [red]perdi la partita[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Grimorio del gusto di Anthony B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Se il tuo [gold]mazzo[/gold] ha meno di {Cards:diff()} {Cards:plural:carta|carte}, [red]perdi la partita[/red]. Altrimenti, alla fine del combattimento, rimuovi X carte dal tuo [gold]mazzo[/gold]."
+}

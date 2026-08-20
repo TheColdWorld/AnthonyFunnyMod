@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Golpe Perfeito do Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Causa {CalculatedDamage:diff()} de dano.\nPara cada carta no seu [gold]baralho[/gold], causa {ExtraDamage:diff()} de dano adicional.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Defesa Perfeita do Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Ganha {CalculatedBlock:diff()} de [gold]Proteção[/gold].\nPara cada carta no seu [gold]baralho[/gold], ganha [green]{CalculationExtra:diff()}[/green] de [gold]Proteção[/gold] adicional.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Defesa do Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Ganha {Block:diff()} de [gold]Proteção[/gold]. No próximo turno, ganha {BlockNextTurn:diff()} de [gold]Proteção[/gold].\nVocê pode ganhar no máximo {MaxBlock:diff()} de [gold]Proteção[/gold] neste turno (o excesso é removido no final do seu turno).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Golpe do Anthony",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Causa {CalculatedDamage:diff()} de dano. Adiciona um [gold]Golpe do Anthony[/gold] ao seu [gold]baralho[/gold] e à sua [gold]pilha de compra[/gold]. Para cada [gold]Golpe do Anthony[/gold] que você tiver, causa {ExtraDamage:diff()} de dano adicional.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Grimório Saboroso do Anthony A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Ao final do combate, remova X cartas do seu [gold]baralho[/gold]. Se o número total de cartas removidas por esta carta exceder {Cards:diff()} {Cards:plural:carta|cartas}, [red]você perde a partida[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Grimório Saboroso do Anthony B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Se o seu [gold]baralho[/gold] tiver menos de {Cards:diff()} {Cards:plural:carta|cartas}, [red]você perde a partida[/red]. Caso contrário, ao final do combate, remova X cartas do seu [gold]baralho[/gold]."
+}

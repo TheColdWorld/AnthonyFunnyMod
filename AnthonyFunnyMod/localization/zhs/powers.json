@@ -1,0 +1,5 @@
+{
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.title": "最大格挡",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.description": "本回合最多获得[blue]15[/blue]点[gold]格挡[/gold]（超出的[gold]格挡[/gold]会在你的回合结束时移除）",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.smartDescription": "本回合最多获得[blue]{Amount}[/blue]点[gold]格挡[/gold]（超出的[gold]格挡[/gold]会在你的回合结束时移除）"
+}

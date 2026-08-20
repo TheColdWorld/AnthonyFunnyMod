@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "Perfekter Anthony-Schlag",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "Verursache {CalculatedDamage:diff()} Schaden.\nFüge für jede Karte in deinem [gold]Deck[/gold] {ExtraDamage:diff()} zusätzlichen Schaden zu.",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "Perfekte Anthony-Verteidigung",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "Erhalte {CalculatedBlock:diff()} [gold]Block[/gold].\nErhalte für jede Karte in deinem [gold]Deck[/gold] [green]{CalculationExtra:diff()}[/green] zusätzlichen [gold]Block[/gold].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "Anthony-Verteidigung",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "Erhalte {Block:diff()} [gold]Block[/gold]. Erhalte in der nächsten Runde {BlockNextTurn:diff()} [gold]Block[/gold].\nDu kannst in dieser Runde höchstens {MaxBlock:diff()} [gold]Block[/gold] erhalten (überschüssiger [gold]Block[/gold] wird am Ende deines Zuges entfernt).",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "Anthony-Schlag",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "Verursache {CalculatedDamage:diff()} Schaden. Füge deinem [gold]Deck[/gold] und [gold]Nachziehstapel[/gold] einen [gold]Anthony-Schlag[/gold] hinzu. Für jeden [gold]Anthony-Schlag[/gold] in deinem Besitz verursachst du {ExtraDamage:diff()} zusätzlichen Schaden.",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "Anthonys Geschmacksgrimoire A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "Entferne am Ende des Kampfes X Karten aus deinem [gold]Deck[/gold]. Wenn die Gesamtzahl der durch diese Karte entfernten Karten {Cards:diff()} {Cards:plural:Karte|Karten} übersteigt, [red]verlierst du den Lauf[/red].",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "Anthonys Geschmacksgrimoire B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "Wenn dein [gold]Deck[/gold] weniger als {Cards:diff()} {Cards:plural:Karte|Karten} hat, [red]verlierst du den Lauf[/red]. Andernfalls entferne am Ende des Kampfes X Karten aus deinem [gold]Deck[/gold]."
+}

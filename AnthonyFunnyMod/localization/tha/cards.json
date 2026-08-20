@@ -1,0 +1,14 @@
+{
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.title": "แอนโทนี่สไตรค์สมบูรณ์แบบ",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_STRIKE_CARD.description": "สร้างความเสียหาย {CalculatedDamage:diff()}\nการ์ดทุกใบใน[gold]กองการ์ด[/gold]ของคุณ ทำให้ความเสียหาย +{ExtraDamage:diff()}",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.title": "แอนโทนี่ดีเฟนด์สมบูรณ์แบบ",
+  "ANTHONY_FUNNY_MOD_CARD_PERFECT_ANTHONY_DEFEND_CARD.description": "ได้รับ {CalculatedBlock:diff()} [gold]บล็อก[/gold]\nการ์ดทุกใบใน[gold]กองการ์ด[/gold]ของคุณ ทำให้ได้รับ[gold]บล็อก[/gold]เพิ่ม [green]{CalculationExtra:diff()}[/green]",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.title": "แอนโทนี่ดีเฟนด์",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_DEFEND_CARD.description": "ได้รับ {Block:diff()} [gold]บล็อก[/gold] เทิร์นถัดไปได้รับ {BlockNextTurn:diff()} [gold]บล็อก[/gold]\nเทิร์นนี้ได้รับ[gold]บล็อก[/gold]สูงสุด {MaxBlock:diff()} (ส่วนเกินจะถูกกำจัดเมื่อจบเทิร์นของคุณ)",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.title": "แอนโทนี่สไตรค์",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_STRIKE_CARD.description": "สร้างความเสียหาย {CalculatedDamage:diff()} เพิ่ม[gold]แอนโทนี่สไตรค์[/gold] 1 ใบใน[gold]กองการ์ด[/gold]และ[gold]กองจั่ว[/gold]ของคุณ การ์ด[gold]แอนโทนี่สไตรค์[/gold]ทุกใบที่คุณมี ทำให้ความเสียหาย +{ExtraDamage:diff()}",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.title": "หนังสือต้องห้ามรสแอนโทนี่ A",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_A.description": "เมื่อจบการต่อสู้ กำจัดการ์ด X ใบจาก[gold]กองการ์ด[/gold]ของคุณ หากจำนวนการ์ดทั้งหมดที่การ์ดนี้กำจัดเกิน {Cards:diff()} ใบ [red]แพ้การเดินทางนี้[/red]",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.title": "หนังสือต้องห้ามรสแอนโทนี่ B",
+  "ANTHONY_FUNNY_MOD_CARD_ANTHONY_FORBIDDEN_GRIMOIRE_B.description": "หาก[gold]กองการ์ด[/gold]ของคุณมีน้อยกว่า {Cards:diff()} ใบ [red]แพ้การเดินทางนี้[/red] มิฉะนั้น เมื่อจบการต่อสู้ กำจัดการ์ด X ใบจาก[gold]กองการ์ด[/gold]ของคุณ"
+}

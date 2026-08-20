@@ -1,0 +1,5 @@
+{
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.title": "最大ブロック",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.description": "このターンは最大[blue]15[/blue]の[gold]ブロック[/gold]しか得られない（超過分はターン終了時に取り除かれる）。",
+  "ANTHONY_FUNNY_MOD_POWER_NO_MORE_BLOCK_POWER.smartDescription": "このターンは最大[blue]{Amount}[/blue]の[gold]ブロック[/gold]しか得られない（超過分はターン終了時に取り除かれる）。"
+}
