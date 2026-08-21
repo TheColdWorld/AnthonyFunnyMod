@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "Kodeks postępowania, którym Anthony kieruje się przy tworzeniu Slay the Spire 2. Należy go ściśle przestrzegać, w przeciwnym razie będą [red][jitter]poważne konsekwencje[/jitter][/red].",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "Księga smaku Anthony'ego",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "Wybierz [gold]Księgę smaku Anthony'ego A[/gold] lub [gold]Księgę smaku Anthony'ego B[/gold] i dodaj ją do swojej [gold]talii[/gold].",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Zmodyfikowana przez Anthony'ego wersja Zakazanej Księgi."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Zmodyfikowana przez Anthony'ego wersja Zakazanej Księgi.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "Zabójca Anthony'ego",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "Po otrzymaniu [red]przegrywasz bieg[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "Zabójca, którego Anthony wysyła, bo zobaczył, że grasz [red][jitter]małą talią[/jitter][/red]."
 }

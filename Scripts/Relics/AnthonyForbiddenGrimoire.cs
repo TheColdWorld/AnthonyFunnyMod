@@ -15,7 +15,7 @@ using System.Threading.Tasks;
 namespace AnthonyFunnyMod.Scripts.Relics;
 
 [RegisterRelic(typeof(EventRelicPool))]
-public class AnthonyForbiddenGrimoire : ModRelicTemplate
+public class AnthonyForbiddenGrimoire : ModRelicTemplate //ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE
 {
     public override RelicRarity Rarity => RelicRarity.Ancient;
     public override RelicAssetProfile AssetProfile => new(

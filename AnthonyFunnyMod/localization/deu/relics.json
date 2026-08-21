@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "Der Verhaltenskodex, nach dem Anthony Slay the Spire 2 entwickelt. Er muss streng befolgt werden, sonst gibt es [red][jitter]ernste Konsequenzen[/jitter][/red].",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "Anthonys Geschmacksgrimoire",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "Wähle eine Karte aus [gold]Anthonys Geschmacksgrimoire A[/gold] oder [gold]Anthonys Geschmacksgrimoire B[/gold] und füge sie deinem [gold]Deck[/gold] hinzu.",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Anthonys veränderte Version des Verbotenen Grimoires."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Anthonys veränderte Version des Verbotenen Grimoires.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "Anthonys Killer",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "Beim Erhalten [red]verlierst du den Lauf[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "Ein Killer, den Anthony schickt, weil er gesehen hat, dass du ein [red][jitter]kleines Deck[/jitter][/red] spielst."
 }

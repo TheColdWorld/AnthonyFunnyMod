@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "Кодекс поведения, которому Энтони следует, создавая Slay the Spire 2. Его нужно строго соблюдать, иначе будут [red][jitter]серьёзные последствия[/jitter][/red].",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "Фирменный гримуар Энтони",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "Выберите [gold]Фирменный гримуар Энтони A[/gold] или [gold]Фирменный гримуар Энтони B[/gold] и добавьте его в вашу [gold]колоду[/gold].",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Изменённая Энтони версия Запретного гримуара."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Изменённая Энтони версия Запретного гримуара.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "Убийца Энтони",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "При получении [red]проигрывает забег[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "Убийца, которого Энтони послал, потому что увидел, что вы играете [red][jitter]с маленькой колодой[/jitter][/red]."
 }

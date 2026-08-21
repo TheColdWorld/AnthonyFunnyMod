@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "安東尼製作《殺戮尖塔2》的行為準則，必須嚴格遵守，否則會產生[red][jitter]嚴重後果[/jitter][/red]",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "安東尼風味魔典",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "從[gold]東尼風味魔典A[/gold]和[gold]東尼風味魔典B[/gold]中選擇一張加入你的[gold]牌組[/gold]",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "安東尼對禁忌魔典修改後的版本"
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "安東尼對禁忌魔典修改後的版本",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "安東尼的殺手",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "獲得時[red]輸掉本局[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "安東尼因為看到你玩[red][jitter]小牌組[/jitter][/red]而派出的殺手"
 }

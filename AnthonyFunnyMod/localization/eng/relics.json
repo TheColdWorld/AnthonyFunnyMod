@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "The code of conduct Anthony follows to make Slay the Spire 2. It must be strictly followed, or there will be [red][jitter]serious consequences[/jitter][/red].",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "Anthony's Flavor Grimoire",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "Choose one of [gold]Anthony's Flavor Grimoire A[/gold] or [gold]Anthony's Flavor Grimoire B[/gold] to add to your [gold]Deck[/gold].",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Anthony's modified version of the Forbidden Grimoire."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Anthony's modified version of the Forbidden Grimoire.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "Anthony's Killer",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "Upon obtaining, [red]lose the run[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "A killer Anthony sends because he saw you playing a [red][jitter]small deck[/jitter][/red]."
 }

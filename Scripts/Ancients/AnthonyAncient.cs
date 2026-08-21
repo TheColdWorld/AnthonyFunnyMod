@@ -19,8 +19,8 @@ public class AnthonyAncient : ModAncientEventTemplate //ANTHONY_FUNNY_MOD_EVENT_
     public override EventAssetProfile AssetProfile => new(BackgroundScenePath: "res://AnthonyFunnyMod/scenes/AnthonyAncient.tscn");
     public IReadOnlyList<EventOption> ALL;
     public override IEnumerable<EventOption> AllPossibleOptions => ALL;
-    private IReadOnlyList<EventOption> Pool_Others_Act2 => [CreateModRelicOption<MerchantController>(), CreateModRelicOption<AnthonyThreeThinkings>(),];
-    private IReadOnlyList<EventOption> Pool_Others_Act3P => [CreateModRelicOption<MerchantController>()];
+    private IReadOnlyList<EventOption> Pool_Others_Act2 => [CreateModRelicOption<MerchantController>(),CreateModRelicOption<AnthonyForbiddenGrimoire>(), CreateModRelicOption<AnthonyThreeThinkings>(),];
+    private IReadOnlyList<EventOption> Pool_Others_Act3P => [CreateModRelicOption<MerchantController>(), CreateModRelicOption<AnthonyForbiddenGrimoire>()];
     private IReadOnlyList<EventOption> Pool_Others
     {
         get
@@ -47,10 +47,10 @@ public class AnthonyAncient : ModAncientEventTemplate //ANTHONY_FUNNY_MOD_EVENT_
     {
         if (Owner == null) return ALL;
         List<EventOption> options = new(3);
-        var item1 = Pool_TimeEater.GetRandom(Rng);
-        if (item1 is not null) options.Add(item1);
         if (Owner.Deck.Cards.Count >= DynamicVars["min_card_count"].IntValue)
         {
+            var item1 = Pool_TimeEater.GetRandom(Rng);
+            if (item1 is not null) options.Add(item1);
             var item2 = Rng.NextItem(Pool_Larger);
             if (item2 is not null) options.Add(item2);
         }

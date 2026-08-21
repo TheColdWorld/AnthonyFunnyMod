@@ -3,7 +3,7 @@
   "name": "Anthony Funny Mod",
   "author": "TheColdWorld",
   "description": "Somethings for fun about Anthony",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "min_game_version": "0.111.0",
   "has_pck": true,
   "has_dll": true,

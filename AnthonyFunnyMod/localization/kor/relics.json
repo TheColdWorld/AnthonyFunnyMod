@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "앤서니가 Slay the Spire 2를 만들 때 따르는 행동 강령. 반드시 엄수해야 하며, 어기면 [red][jitter]심각한 결과[/jitter][/red]가 발생합니다.",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "앤서니풍 마법서",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "[gold]앤서니풍 마법서 A[/gold] 또는 [gold]앤서니풍 마법서 B[/gold] 중 하나를 선택해 [gold]덱[/gold]에 추가합니다.",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "앤서니가 금지된 마법서를 개량한 버전."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "앤서니가 금지된 마법서를 개량한 버전.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "앤서니의 킬러",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "획득 시 [red]런에서 패배합니다[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "앤서니가 [red][jitter]작은 덱[/jitter][/red]으로 플레이하는 걸 보고 보낸 킬러."
 }

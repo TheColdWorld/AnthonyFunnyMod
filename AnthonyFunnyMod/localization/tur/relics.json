@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "Anthony'nin Slay the Spire 2'yi yaparken izlediği davranış kodu. Kesinlikle uyulmalıdır, aksi halde [red][jitter]ciddi sonuçlar[/jitter][/red] doğar.",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "Anthony Lezzetli Grimoire",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "[gold]Anthony Lezzetli Grimoire A[/gold] veya [gold]Anthony Lezzetli Grimoire B[/gold]'den birini seç ve [gold]destene[/gold] ekle.",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Anthony'nin Yasaklı Grimoire üzerinde yaptığı değişiklik."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "Anthony'nin Yasaklı Grimoire üzerinde yaptığı değişiklik.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "Anthony'nin Katili",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "Elde edince [red]run kaybedilir[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "Anthony'nin [red][jitter]küçük desteyle[/jitter][/red] oynadığını gördüğü için gönderdiği katil."
 }

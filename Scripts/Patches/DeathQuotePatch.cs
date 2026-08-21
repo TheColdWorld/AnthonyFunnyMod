@@ -8,6 +8,8 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Screens.RunHistoryScreen;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.Saves;
+using System.Linq;
+using static Godot.HttpRequest;
 
 namespace AnthonyFunnyMod.Scripts.Patches;
 
@@ -20,7 +22,15 @@ public class DeathQuotePatch
     {
         if (history.WasAbandoned)
         {
-            if (RunHistoryUtils.HistoryRelicSavePropertyAny<bool>(history, ModelDb.GetId<MerchantController>(), nameof(MerchantController.Killed), TrueIfTrue))
+            if(history.Players.Any(p=>p.Relics.Any(r => ModelDb.GetId<AnthonyKiller>().Equals(r.Id))))
+            {
+                CharacterModel character = SaveUtil.CharacterOrDeprecated(characterId);
+                LocString quote = new("run_history", "SMALL_DECK.deathMessage");
+                character.AddDetailsTo(quote);
+                __result = quote.GetFormattedText();
+                return false;
+            }
+            else if (RunHistoryUtils.HistoryRelicSavePropertyAny<bool>(history, ModelDb.GetId<MerchantController>(), nameof(MerchantController.Killed), TrueIfTrue))
             {
                 CharacterModel character = SaveUtil.CharacterOrDeprecated(characterId);
                 LocString quote = new("run_history", "SMALL_DECK.deathMessage");
@@ -36,7 +46,7 @@ public class DeathQuotePatch
                 __result = quote.GetFormattedText();
                 return false;
             }
-            else if (RunHistoryUtils.HistoryCardSavePropertyAny<bool>(history, ModelDb.GetId<AnthonyForbiddenGrimoireA>(), nameof(AnthonyForbiddenGrimoireA.Killed), b => b))
+            else if (RunHistoryUtils.HistoryCardSavePropertyAny<bool>(history, ModelDb.GetId<AnthonyForbiddenGrimoireA>(), nameof(AnthonyForbiddenGrimoireA.Killed), TrueIfTrue))
             {
                 CharacterModel character = SaveUtil.CharacterOrDeprecated(characterId);
                 LocString quote = new("run_history", "SMALL_DECK.deathMessage");
@@ -61,7 +71,15 @@ public class DeathQuotePatch
     {
         if (history.WasAbandoned)
         {
-            if (RunHistoryUtils.HistoryRelicSavePropertyAny<bool>(history, ModelDb.GetId<MerchantController>(), nameof(MerchantController.Killed), TrueIfTrue))
+            if (history.Players.Any(p => p.Relics.Any(r => ModelDb.GetId<AnthonyKiller>().Equals(r.Id))))
+            {
+                CharacterModel character = SaveUtil.CharacterOrDeprecated(characterId);
+                LocString quote = new("run_history", "SMALL_DECK.deathMessage");
+                character.AddDetailsTo(quote);
+                ____deathQuoteLabel.Text = quote.GetFormattedText();
+                return false;
+            }
+            else if (RunHistoryUtils.HistoryRelicSavePropertyAny<bool>(history, ModelDb.GetId<MerchantController>(), nameof(MerchantController.Killed), TrueIfTrue))
             {
                 CharacterModel character = SaveUtil.CharacterOrDeprecated(characterId);
                 LocString quote = new("run_history", "SMALL_DECK.deathMessage");

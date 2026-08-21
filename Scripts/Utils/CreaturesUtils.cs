@@ -8,7 +8,7 @@ namespace AnthonyFunnyMod.Scripts.Utils;
 public static class CreaturesUtils
 {
 
-    public static async Task KillAllAsync(params Creature[] creatures)
+    public static async Task KillAllAsync()
     {
         if (RunManager.Instance.NetService.Type is NetGameType.Singleplayer or NetGameType.Host)
         {

@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "アンソニーがSlay the Spire 2を作る際に従う行動規範。厳守しなければ[red][jitter]重大な結果[/jitter][/red]を招く。",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "アンソニー風味グリモワール",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "[gold]アンソニー風味グリモワールA[/gold]か[gold]アンソニー風味グリモワールB[/gold]を選び、[gold]デッキ[/gold]に加える。",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "アンソニーが禁断のグリモワールを改変したバージョン。"
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "アンソニーが禁断のグリモワールを改変したバージョン。",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "アンソニーの殺し屋",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "取得時、[red]ランに敗北する[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "アンソニーが[red][jitter]小さなデッキ[/jitter][/red]でプレイするのを見て差し向けた殺し屋。"
 }

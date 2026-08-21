@@ -23,5 +23,8 @@
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_THREE_THINKINGS.flavor": "El código de conducta que Anthony sigue para crear Slay the Spire 2. Debe cumplirse estrictamente, o habrá [red][jitter]consecuencias graves[/jitter][/red].",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.title": "Grimorio de sabor de Anthony",
   "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.description": "Elige [gold]el Grimorio de sabor de Anthony A[/gold] o [gold]el Grimorio de sabor de Anthony B[/gold] y añádelo a tu [gold]mazo[/gold].",
-  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "La versión modificada por Anthony del Grimorio Prohibido."
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_FORBIDDEN_GRIMOIRE.flavor": "La versión modificada por Anthony del Grimorio Prohibido.",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.title": "El asesino de Anthony",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.description": "Al obtenerlo, [red]pierdes la partida[/red]",
+  "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_KILLER.flavor": "Un asesino que Anthony envía porque te vio jugar con un [red][jitter]mazo pequeño[/jitter][/red]."
 }

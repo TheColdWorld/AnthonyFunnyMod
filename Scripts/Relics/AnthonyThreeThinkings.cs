@@ -58,7 +58,7 @@ public class AnthonyThreeThinkings : ModRelicTemplate //ANTHONY_FUNNY_MOD_RELIC_
             if (Owner.Deck.Cards.Count < DynamicVars.Cards.IntValue)
             {
                 Killed = true;
-                await CreaturesUtils.KillAllAsync(Owner.Creature);
+                await CreaturesUtils.KillAllAsync();
             }
         }
     }

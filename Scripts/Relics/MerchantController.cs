@@ -108,6 +108,6 @@ public sealed class MerchantController : ModRelicTemplate //ANTHONY_FUNNY_MOD_RE
     public Task KillOwnerAsync()
     {
         Killed = true;
-        return CreaturesUtils.KillAllAsync(Owner.Creature);
+        return CreaturesUtils.KillAllAsync();
     }
 }
