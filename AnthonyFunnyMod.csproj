@@ -7,8 +7,7 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
 	  <Sts2Dir>D:\SteamLibrary\steamapps\common\Slay the Spire 2</Sts2Dir>
 	  <Sts2DataDir>$(Sts2Dir)\data_sts2_windows_x86_64</Sts2DataDir>
-	  <RitsuLibDeployDir>$(Sts2Dir)/mods/RitsuLib/</RitsuLibDeployDir>
-	  <VersionPrefix>1.0.1</VersionPrefix>
+	  <VersionPrefix>1.0.3</VersionPrefix>
   </PropertyGroup>
   <ItemGroup>
     <Content Include="AnthonyFunnyMod.json" />
@@ -40,7 +39,7 @@
 		</Reference>
 	</ItemGroup>
   <ItemGroup>
-    <PackageReference Include="STS2.RitsuLib" Version="0.5.12" />
+    <PackageReference Include="STS2.RitsuLib" Version="0.6.17" />
   </ItemGroup>
 	<Target Name="Copy Debug Mod" AfterTargets="PostBuildEvent" Condition="'$(Configuration)' == 'Debug' Or '$(Configuration)' == 'ExportDebug'">
 		<Message Text="Copying mod to Slay the Spire 2 mods folder..." Importance="high" />

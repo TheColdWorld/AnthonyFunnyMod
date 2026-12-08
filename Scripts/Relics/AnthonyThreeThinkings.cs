@@ -12,6 +12,7 @@ using MegaCrit.Sts2.Core.Models.Monsters;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using MegaCrit.Sts2.Core.Rewards;
+using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.Saves.Runs;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
@@ -51,16 +52,17 @@ public class AnthonyThreeThinkings : ModRelicTemplate //ANTHONY_FUNNY_MOD_RELIC_
         }
     }
     protected override IEnumerable<IHoverTip> AdditionalHoverTips => [HoverTipFactory.FromPower<StrengthPower>()];
-    public override async Task AfterActEntered()
+    public override Task AfterActEntered() => Killed ? CreaturesUtils.KillAllAsync() : Task.CompletedTask;
+    public override Task BeforeActEntered()
     {
         if (Owner.RunState.CurrentActIndex >= 2)
         {
             if (Owner.Deck.Cards.Count < DynamicVars.Cards.IntValue)
             {
                 Killed = true;
-                await CreaturesUtils.KillAllAsync();
             }
         }
+        return Task.CompletedTask;
     }
     public override Task AfterCardPlayedLate(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

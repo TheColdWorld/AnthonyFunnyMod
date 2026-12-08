@@ -3,7 +3,6 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using MegaCrit.Sts2.Core.Models.Events;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 using STS2RitsuLib.Utils;
@@ -67,8 +66,8 @@ public class AnthonyEvent : ModEventTemplate // ANTHONY_FUNNY_MOD_EVENT_ANTHONY_
                 await RelicCmd.Obtain<AnthonyCardAdderRelic>(Owner);
                 SetEventFinished(L10NLookup($"{Id.Entry}.end.ANTHONY_FUNNY_MOD_RELIC_ANTHONY_CARD_ADDER_RELIC.description"));
             }, ModOptionKey("SMALLER", "ANTHONY_FUNNY_MOD_RELIC_ANTHONY_CARD_ADDER_RELIC"), HoverTipFactory.FromRelic<AnthonyCardAdderRelic>());
-            EventOption refuse = new EventOption(this, () => RelicCmd.Obtain<AnthonyKiller>(Owner.RunState.Players[0]),ModOptionKey("SMALLER","REFUSE")).ThatWillKillPlayerIf(p=> true);
-            if(Owner.RunState.CurrentActIndex ==1)
+            EventOption refuse = new EventOption(this, () => RelicCmd.Obtain<AnthonyKiller>(Owner.RunState.Players[0]), ModOptionKey("SMALLER", "REFUSE")).ThatWillKillPlayerIf(p => true);
+            if (Owner.RunState.CurrentActIndex == 1)
             {
                 EventOption threeThinkings = new(this, async () =>
                 {
@@ -79,16 +78,16 @@ public class AnthonyEvent : ModEventTemplate // ANTHONY_FUNNY_MOD_EVENT_ANTHONY_
             }
             else
             {
-                SetEventState(L10NLookup($"{Id.Entry}.pages.SMALLER.description"), [cardAdder,refuse]);
+                SetEventState(L10NLookup($"{Id.Entry}.pages.SMALLER.description"), [cardAdder, refuse]);
             }
-            
+
         }
     }
 
 
     protected override Task BeforeEventStarted(bool isPreFinished)
     {
-        Owner?.CanUseOrRemovePotions = false;   
+        Owner?.CanUseOrRemovePotions = false;
         return Task.CompletedTask;
     }
     protected override void OnEventFinished() => Owner?.CanUseOrRemovePotions = true;

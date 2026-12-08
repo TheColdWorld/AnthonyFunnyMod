@@ -22,7 +22,7 @@ public sealed class MerchantController : ModRelicTemplate //ANTHONY_FUNNY_MOD_RE
     public static readonly LocString Not_Good_LocString = new("merchant_room", "MERCHANT.cardRemovalFail.notGood");
     public override RelicAssetProfile AssetProfile => new(
         "res://images/relics/circlet.png",
-        "res://images/atlases/relic_outline_atlas.sprites/circlet.tres", 
+        "res://images/atlases/relic_outline_atlas.sprites/circlet.tres",
         "res://images/relics/circlet.png"
         );
     public override RelicRarity Rarity => RelicRarity.Ancient;

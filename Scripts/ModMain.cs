@@ -1,3 +1,4 @@
+using AnthonyFunnyMod.Scripts.NetWork;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Modding;
@@ -20,5 +21,6 @@ public class ModMain
         Assembly assembly = Assembly.GetExecutingAssembly();
         RitsuLibFramework.EnsureGodotScriptsRegistered(assembly, Logger);
         ModTypeDiscoveryHub.RegisterModAssembly(ModId, assembly);
+        DeathSync.Register();
     }
 }

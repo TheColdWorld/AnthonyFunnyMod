@@ -19,7 +19,7 @@ public class AnthonyAncient : ModAncientEventTemplate //ANTHONY_FUNNY_MOD_EVENT_
     public override EventAssetProfile AssetProfile => new(BackgroundScenePath: "res://AnthonyFunnyMod/scenes/AnthonyAncient.tscn");
     public IReadOnlyList<EventOption> ALL;
     public override IEnumerable<EventOption> AllPossibleOptions => ALL;
-    private IReadOnlyList<EventOption> Pool_Others_Act2 => [CreateModRelicOption<MerchantController>(),CreateModRelicOption<AnthonyForbiddenGrimoire>(), CreateModRelicOption<AnthonyThreeThinkings>(),];
+    private IReadOnlyList<EventOption> Pool_Others_Act2 => [CreateModRelicOption<MerchantController>(), CreateModRelicOption<AnthonyForbiddenGrimoire>(), CreateModRelicOption<AnthonyThreeThinkings>(),];
     private IReadOnlyList<EventOption> Pool_Others_Act3P => [CreateModRelicOption<MerchantController>(), CreateModRelicOption<AnthonyForbiddenGrimoire>()];
     private IReadOnlyList<EventOption> Pool_Others
     {

@@ -14,8 +14,8 @@ namespace AnthonyFunnyMod.Scripts.Patches.Merchant;
 public class MerchantBeforeRemoveCardHookPatch
 {
     [HarmonyPrefix]
-    [HarmonyPatch("OnTryPurchaseWrapper")]
-    public static bool BlockCardRemoval(MerchantEntry __instance, ref Task<bool> __result, MerchantInventory? inventory, bool ignoreCost)
+    [HarmonyPatch("OnTryPurchaseInternal")]
+    public static bool BlockCardRemoval(MerchantEntry __instance, ref Task<(bool, int)> __result, MerchantInventory? inventory, bool ignoreCost)
     {
         if (__instance is not MerchantCardRemovalEntry) return true;
         if (!RunManager.Instance.IsInProgress)
@@ -34,7 +34,7 @@ public class MerchantBeforeRemoveCardHookPatch
             if (relic.WillKill())
             {
                 _ = TaskHelper.RunSafely(relic.KillOwnerAsync());
-                __result = Task.FromResult(false);
+                __result = Task.FromResult((false, 0));
                 return false;
             }
             if (!relic.IsMutable) return true;
@@ -47,7 +47,7 @@ public class MerchantBeforeRemoveCardHookPatch
                 MerchantUtils.SpeakForMerchant(MerchantController.Not_Good_LocString);
             }
             relic.Clicks++;
-            __result = Task.FromResult(false);
+            __result = Task.FromResult((false, 0));
             return false;
         }
         return true;

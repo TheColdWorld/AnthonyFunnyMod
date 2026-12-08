@@ -9,7 +9,6 @@ using MegaCrit.Sts2.Core.Nodes.Screens.RunHistoryScreen;
 using MegaCrit.Sts2.Core.Runs;
 using MegaCrit.Sts2.Core.Saves;
 using System.Linq;
-using static Godot.HttpRequest;
 
 namespace AnthonyFunnyMod.Scripts.Patches;
 
@@ -22,7 +21,7 @@ public class DeathQuotePatch
     {
         if (history.WasAbandoned)
         {
-            if(history.Players.Any(p=>p.Relics.Any(r => ModelDb.GetId<AnthonyKiller>().Equals(r.Id))))
+            if (history.Players.Any(p => p.Relics.Any(r => ModelDb.GetId<AnthonyKiller>().Equals(r.Id))))
             {
                 CharacterModel character = SaveUtil.CharacterOrDeprecated(characterId);
                 LocString quote = new("run_history", "SMALL_DECK.deathMessage");

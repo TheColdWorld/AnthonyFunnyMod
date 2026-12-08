@@ -20,7 +20,7 @@ public class AnthonyForbiddenGrimoire : ModRelicTemplate //ANTHONY_FUNNY_MOD_REL
     public override RelicRarity Rarity => RelicRarity.Ancient;
     public override RelicAssetProfile AssetProfile => new(
         "res://images/relics/dusty_tome.png",
-        "res://images/atlases/relic_outline_atlas.sprites/dusty_tome.tres", 
+        "res://images/atlases/relic_outline_atlas.sprites/dusty_tome.tres",
         "res://images/relics/dusty_tome.png"
         );
     public override async Task AfterObtained()
@@ -39,6 +39,7 @@ public class AnthonyForbiddenGrimoire : ModRelicTemplate //ANTHONY_FUNNY_MOD_REL
             if (item != chosen)
             {
                 base.Owner.RunState.CurrentMapPointHistoryEntry?.GetEntry(base.Owner.NetId).CardChoices.Add(new CardChoiceHistoryEntry(item, wasPicked: false));
+
             }
         }
     }
